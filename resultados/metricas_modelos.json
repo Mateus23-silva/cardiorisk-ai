@@ -1,0 +1,112 @@
+{
+  "total_amostras": 297,
+  "amostras_treino": 237,
+  "amostras_teste": 60,
+  "distribuicao_classes": {
+    "sem_doenca": 160,
+    "com_doenca": 137
+  },
+  "melhor_modelo": "SVM (RBF)",
+  "metricas": [
+    {
+      "Modelo": "SVM (RBF)",
+      "CV Acurácia (5-fold)": 0.8145,
+      "CV ROC-AUC (5-fold)": 0.8773,
+      "Acurácia": 0.85,
+      "Precisão": 0.88,
+      "Sensibilidade (Recall)": 0.7857,
+      "F1-Score": 0.8302,
+      "ROC-AUC": 0.9587
+    },
+    {
+      "Modelo": "Regressão Logística",
+      "CV Acurácia (5-fold)": 0.8223,
+      "CV ROC-AUC (5-fold)": 0.8938,
+      "Acurácia": 0.85,
+      "Precisão": 0.88,
+      "Sensibilidade (Recall)": 0.7857,
+      "F1-Score": 0.8302,
+      "ROC-AUC": 0.9509
+    },
+    {
+      "Modelo": "Random Forest",
+      "CV Acurácia (5-fold)": 0.8185,
+      "CV ROC-AUC (5-fold)": 0.9014,
+      "Acurácia": 0.8167,
+      "Precisão": 0.84,
+      "Sensibilidade (Recall)": 0.75,
+      "F1-Score": 0.7925,
+      "ROC-AUC": 0.9397
+    },
+    {
+      "Modelo": "Gradient Boosting",
+      "CV Acurácia (5-fold)": 0.7592,
+      "CV ROC-AUC (5-fold)": 0.8771,
+      "Acurácia": 0.8,
+      "Precisão": 0.8333,
+      "Sensibilidade (Recall)": 0.7143,
+      "F1-Score": 0.7692,
+      "ROC-AUC": 0.9074
+    },
+    {
+      "Modelo": "Rede Neural (MLP)",
+      "CV Acurácia (5-fold)": 0.7163,
+      "CV ROC-AUC (5-fold)": 0.7448,
+      "Acurácia": 0.8167,
+      "Precisão": 1.0,
+      "Sensibilidade (Recall)": 0.6071,
+      "F1-Score": 0.7556,
+      "ROC-AUC": 0.8471
+    }
+  ],
+  "importancia_atributos": [
+    {
+      "atributo": "num_vasos",
+      "rotulo": "Nº de Vasos Principais Coloridos",
+      "importancia_media": 0.08348214285714292,
+      "desvio_padrao": 0.022027077058123047
+    },
+    {
+      "atributo": "talio",
+      "rotulo": "Teste de Tálio (Cintilografia)",
+      "importancia_media": 0.030178571428571496,
+      "desvio_padrao": 0.019639001244919744
+    },
+    {
+      "atributo": "depressao_st",
+      "rotulo": "Depressão do Segmento ST",
+      "importancia_media": 0.029285714285714328,
+      "desvio_padrao": 0.009766894050196036
+    },
+    {
+      "atributo": "freq_cardiaca_max",
+      "rotulo": "Frequência Cardíaca Máxima (bpm)",
+      "importancia_media": 0.0183928571428572,
+      "desvio_padrao": 0.009449744557070178
+    },
+    {
+      "atributo": "tipo_dor_peito",
+      "rotulo": "Tipo de Dor no Peito",
+      "importancia_media": 0.017053571428571498,
+      "desvio_padrao": 0.012138096493255932
+    },
+    {
+      "atributo": "sexo",
+      "rotulo": "Sexo Biológico",
+      "importancia_media": 0.012812500000000062,
+      "desvio_padrao": 0.006322286059678744
+    },
+    {
+      "atributo": "inclinacao_st",
+      "rotulo": "Inclinação do Segmento ST",
+      "importancia_media": 0.008437500000000053,
+      "desvio_padrao": 0.010774939923597853
+    },
+    {
+      "atributo": "angina_exercicio",
+      "rotulo": "Angina Induzida por Exercício",
+      "importancia_media": 0.007901785714285766,
+      "desvio_padrao": 0.004016864956857865
+    }
+  ]
+}
