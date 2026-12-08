@@ -3,8 +3,8 @@
 Projeto final desenvolvido para a disciplina de **Inteligência Artificial** do curso de Tecnologia em Análise e Desenvolvimento de Sistemas — **IFPB Campus Esperança**.
 
 ## 👥 Equipe
-* **Mateus Miranda**
-* **Arthur Henrique**
+* [**Mateus Miranda**](https://github.com/Mateus23-silva)
+* [**Arthur Henrique**](https://github.com/4rthurhr)
 
 ---
 
