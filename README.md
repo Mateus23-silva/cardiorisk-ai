@@ -38,7 +38,7 @@ As doenças cardiovasculares representam uma das principais causas de mortalidad
 ## 📂 Estrutura do Repositório
 
 ```text
-Projeto-dis-IA/
+cardiorisk-ai/
 ├── dados/
 │   ├── processed.cleveland.data   # Dataset UCI Cleveland Heart Disease
 │   └── dicionario_dados.md        # Dicionário clínico dos 13 atributos e perfis de teste
